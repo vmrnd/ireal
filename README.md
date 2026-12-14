@@ -1,23 +1,26 @@
-# "I'm Done" — iReal Pro chart
+# iReal Pro charts — "I'm Done" and a Christmas playlist
 
-Generates an [iReal Pro](https://www.irealpro.com/) chord chart for Rachel Schlesinger's
-"I'm Done" from the song structure encoded in `make_ireal.py`.
+Generates [iReal Pro](https://www.irealpro.com/) import links from small Python scripts.
 
 ## Files
 
 | File | What it is |
 | --- | --- |
-| `make_ireal.py` | Source — encodes the sections/chords and emits the files below |
-| `Im Done.ireal` | iReal Pro chart (an `irealbook://` import URL) |
-| `Im Done.html` | Click-to-import page for the chart |
-| `Im Done - chart.txt` | Human-readable chart, one bar per chord |
+| `make_ireal.py` | "I'm Done" — structure/chord chart generator |
+| `Im Done.ireal` | "I'm Done" chart (`irealbook://` import URL) |
+| `Im Done.html` | Click-to-import page for "I'm Done" |
+| `make_christmas.py` | Six carols — playlist generator |
+| `Christmas.ireal` | Christmas playlist (`irealbook://` import URL) |
+| `Christmas.html` | Click-to-import page (playlist + individual songs) |
 
 ## Build
 
 ```sh
 python3 make_ireal.py
+python3 make_christmas.py
 ```
 
-Rewrites `Im Done.ireal`, `Im Done.html` and `Im Done - chart.txt` from the `SECTIONS`
-table in the script. Edit that table (and `TITLE` / `COMPOSER` / `STYLE` / `KEY`) to change
-the chart.
+`make_ireal.py` builds "I'm Done" from the `FORM` table (sections, repeat counts, key).
+`make_christmas.py` builds the playlist from the `SONGS` table.
+
+To change a chart, edit the relevant table (and `TITLE` / `COMPOSER` / `STYLE` / `KEY`).
