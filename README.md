@@ -11,8 +11,6 @@ Generates an [iReal Pro](https://www.irealpro.com/) chord chart for Rachel Schle
 | `Im Done.ireal` | iReal Pro chart (an `irealbook://` import URL) |
 | `Im Done.html` | Click-to-import page for the chart |
 | `Im Done - chart.txt` | Human-readable chart, one bar per chord |
-| `I'm Done - for performing-Bass_Guitar_(tablature).pdf` | Source bass tablature / reference |
-| `render/` | Rendered preview images of the chart |
 
 ## Build
 
